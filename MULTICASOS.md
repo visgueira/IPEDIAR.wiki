@@ -9,7 +9,7 @@ Após abrir o IPEDIAR clique no menu Iniciar e selecione a opção Multicasos co
 
 <img width="511" alt="image" src="https://user-images.githubusercontent.com/5096974/230725006-1c3370dc-6ad8-469e-8dc5-cfe5485da0cd.png">
 
-Será apresentada uma janela informando que o usuário será solicitado a indicar a pasta com a PRIMEIRA indexação a ser aberta com o multicasos. 
+Será apresentada uma janela informando que o usuário será solicitado a indicar a pasta com a **PRIMEIRA** indexação a ser aberta com o multicasos. 
 
 <img width="278" alt="image" src="https://user-images.githubusercontent.com/5096974/230725451-b6bc8ad0-4aac-403b-aba4-6b334c2c1d39.png">
 
@@ -17,7 +17,7 @@ Clique em OK e indica essa pasta.
 
 <img width="469" alt="image" src="https://user-images.githubusercontent.com/5096974/230725823-a298c98f-8e16-4023-8f8a-37021ba5a8c3.png">
 
-Repita esse processo para a SEGUNDA pasta.
+Repita esse processo para a **SEGUNDA** pasta.
 
 <img width="277" alt="image" src="https://user-images.githubusercontent.com/5096974/230725978-2c2fd466-d68d-4464-b3a6-2e1110072ad3.png">
 
