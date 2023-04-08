@@ -3,7 +3,7 @@ O IPED dispõe de um recurso denominado **multicasos** que possibilita carregar 
 
 Além de poder analisar diversas indexações ao mesmo tempo, os marcadores inseridos quando da análise em memória (multicasos) persistem quando o multicasos é desfeito, ou seja, os marcadores são inseridos nas indexações originais, e depois podem ser consultados individualmente.
 
-Dessa forma o **_IPEDIAR_** possibilita o uso desse recurso do IPED de forma intuitiva ao usuário.
+Dessa forma, o **_IPEDIAR_** possibilita o uso desse recurso do IPED de forma intuitiva ao usuário.
 
 ## Modo de uso
 
