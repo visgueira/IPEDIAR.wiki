@@ -1,8 +1,11 @@
 
 O IPED dispõe de um recurso denominado **multicasos** que possibilita carregar em memória duas ou mais indexações e tem como um dos objetivos, por exemplo, realizar a análise dessas indexações de uma vez só.
-Uma das vantagens do uso do multicasos é que os marcadores inseridos quando da análise em memória (multicasos) persistem quando o multicasos é desfeito, ou seja, os marcadores são inseridos nas indexações originais, e 
-depois podem ser consultados individualmente.
+
+Além de poder analisar diversas indexações ao mesmo tempo, os marcadores inseridos quando da análise em memória (multicasos) persistem quando o multicasos é desfeito, ou seja, os marcadores são inseridos nas indexações originais, e depois podem ser consultados individualmente.
 
 # Modo de uso
 
-Após abrir o IPEDIAR clique no menu Iniciar, conforme a figura abaixo e selecione a opção Multicasos.... **EM CONSTRUÇÃO**
+Após abrir o IPEDIAR clique no menu Iniciar e selecione a opção Multicasos conforme a imagem abaixo.
+
+<img width="511" alt="image" src="https://user-images.githubusercontent.com/5096974/230725006-1c3370dc-6ad8-469e-8dc5-cfe5485da0cd.png">
+
