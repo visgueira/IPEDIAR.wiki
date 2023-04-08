@@ -3,7 +3,7 @@ O IPED dispõe de um recurso denominado **multicasos** que possibilita carregar 
 
 Além de poder analisar diversas indexações ao mesmo tempo, os marcadores inseridos quando da análise em memória (multicasos) persistem quando o multicasos é desfeito, ou seja, os marcadores são inseridos nas indexações originais, e depois podem ser consultados individualmente.
 
-# Modo de uso
+## Modo de uso
 
 Após abrir o IPEDIAR clique no menu Iniciar e selecione a opção Multicasos conforme a imagem abaixo.
 
@@ -17,6 +17,36 @@ Clique em OK e indica essa pasta.
 
 <img width="469" alt="image" src="https://user-images.githubusercontent.com/5096974/230725823-a298c98f-8e16-4023-8f8a-37021ba5a8c3.png">
 
+Repita esse processo para a SEGUNDA pasta.
+
+<img width="277" alt="image" src="https://user-images.githubusercontent.com/5096974/230725978-2c2fd466-d68d-4464-b3a6-2e1110072ad3.png">
+
+Indicando a SEGUNDA pasta.
+
+<img width="471" alt="image" src="https://user-images.githubusercontent.com/5096974/230726411-4baf13a2-0808-4e27-b952-af42dbabb6ef.png">
+
+Após a indicação da SEGUNDA pasta será questionado ao usuário se existem outras pastas com indexação para abrir em multicasos, se esse for o seu caso basta clicar em **SIM**, caso contrário clique em **NÃO** e indique a(s) próxima(s) pastas. 
+
+<img width="282" alt="image" src="https://user-images.githubusercontent.com/5096974/230726580-b43dfdd3-ef06-4b7f-938b-e68c063b5b3f.png">
+
+Ao final da indação das pastas o usuário é informado que deve aguardar até o processamento do IPED seja iniciado, o que é constatado com a exibição da tela de abertura. Obs: em algumas situações essa tela pode demorar um pouco para abrir.
+
+<img width="312" alt="image" src="https://user-images.githubusercontent.com/5096974/230726772-5411dbec-c84e-4237-b0f7-0c5a7ba4fde2.png">
+
+Tela de abertura do IPED
+
+<img width="275" alt="image" src="https://user-images.githubusercontent.com/5096974/230726821-f1ac2192-44f9-4cf2-b854-135faf212584.png">
+
+O resultado final uma indexação aberta em memória com as indexações indicadas, o que pode ser conferido clicando na **Área de Classificação** e depois na aba **Evidências**.
+
+<img width="960" alt="image" src="https://user-images.githubusercontent.com/5096974/230727320-bcb69b70-a05e-4f89-a919-8c68bca54890.png">
 
 
- 
+
+
+
+
+
+
+
+
