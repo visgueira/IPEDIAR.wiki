@@ -1,4 +1,4 @@
-<img width="288" alt="image" src="https://user-images.githubusercontent.com/5096974/230725167-ca33d570-728e-4a43-b6f6-c3e79966dd38.png">
+<img width="488" alt="image" src="https://user-images.githubusercontent.com/5096974/230725167-ca33d570-728e-4a43-b6f6-c3e79966dd38.png">
 
 # Seja bem vindos à IPEDIAR wiki!
 
