@@ -1,5 +1,5 @@
 
-O IPED dispõe de um recurso denominado **multicasos** que possibilita carregar em memória duas ou mais indexações e tem como um dos objetivos, por exemplo, realizar a análise dessas indexações de uma vez só.
+O IPED dispõe de um recurso denominado **multicasos** que possibilita carregar em memória **duas ou mais** indexações e tem como um dos objetivos, por exemplo, realizar a análise dessas indexações de uma vez só.
 
 Além de poder analisar diversas indexações ao mesmo tempo, os marcadores inseridos quando da análise em memória (multicasos) persistem quando o multicasos é desfeito, ou seja, os marcadores são inseridos nas indexações originais, e depois podem ser consultados individualmente.
 
@@ -27,11 +27,11 @@ Indicando a SEGUNDA pasta.
 
 <img width="471" alt="image" src="https://user-images.githubusercontent.com/5096974/230726411-4baf13a2-0808-4e27-b952-af42dbabb6ef.png">
 
-Após a indicação da SEGUNDA pasta será questionado ao usuário se existem outras pastas com indexação para abrir em multicasos, se esse for o seu caso basta clicar em **SIM**, caso contrário clique em **NÃO** e indique a(s) próxima(s) pastas. 
+Após a indicação da SEGUNDA pasta será questionado ao usuário se existem outras pastas com indexação para abrir em multicasos, se esse for o seu caso basta clicar em **SIM** e indique a(s) próxima(s) pastas, caso contrário clique em **NÃO** . 
 
 <img width="282" alt="image" src="https://user-images.githubusercontent.com/5096974/230726580-b43dfdd3-ef06-4b7f-938b-e68c063b5b3f.png">
 
-Ao final da indação das pastas o usuário é informado que deve aguardar até o processamento do IPED seja iniciado, o que é constatado com a exibição da tela de abertura. Obs: em algumas situações essa tela pode demorar um pouco para abrir.
+Ao final da indação das pastas o usuário é informado que deve aguardar até que o processamento do IPED seja iniciado, o que será constatado com a exibição da tela de abertura do IPED. Obs: em algumas situações essa tela pode demorar um pouco para abrir.
 
 <img width="312" alt="image" src="https://user-images.githubusercontent.com/5096974/230726772-5411dbec-c84e-4237-b0f7-0c5a7ba4fde2.png">
 
