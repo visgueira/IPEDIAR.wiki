@@ -4,7 +4,7 @@
 
 ## O que é o IPEDIAR?
 
-Aplicativo que serve como interface gráfica de usuário (GUI) para uso de recursos do [**IPED**](https://github.com/lfcnassif/IPED/releases) 🔎 em evidências digitais ou documentos físicos que são objeto de análise, seja ela pericial ou de cunho investigativo por entidades e/ou órgãos de investigação, fiscalização e controle.
+Aplicativo que serve como interface gráfica de usuário (GUI) para uso de recursos do [**IPED**](https://github.com/lfcnassif/IPED/releases) 🔎 em evidências digitais ou documentos físicos que são objeto de análise, seja ela pericial ou de cunho investigativo realizadas por entidades e/ou órgãos de investigação, fiscalização e controle.
 
 ## Requisitos
 
