@@ -27,7 +27,7 @@ Indicando a SEGUNDA pasta.
 
 <img width="471" alt="image" src="https://user-images.githubusercontent.com/5096974/230726411-4baf13a2-0808-4e27-b952-af42dbabb6ef.png">
 
-Após a indicação da SEGUNDA pasta será questionado ao usuário se existem outras pastas com indexação para abrir em multicasos, se esse for o seu caso basta clicar em **SIM** e indique a(s) próxima(s) pastas, caso contrário clique em **NÃO** . 
+Após a indicação da SEGUNDA pasta será questionado ao usuário se existem outras pastas com indexação para abrir em multicasos, se esse for o seu caso basta clicar em **SIM** e indique a(s) próxima(s) pastas da mesma forma que fez com a PRIMEIRA e a SEGUNDA, caso contrário clique em **NÃO** . 
 
 <img width="282" alt="image" src="https://user-images.githubusercontent.com/5096974/230726580-b43dfdd3-ef06-4b7f-938b-e68c063b5b3f.png">
 
