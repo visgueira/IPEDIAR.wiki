@@ -41,6 +41,8 @@ Tela de abertura do IPED
 
 O resultado final uma indexação aberta em memória com as indexações indicadas, o que pode ser conferido clicando na **Área de Classificação** e depois na aba **Evidências**.
 
+Pronto!! Agora o usuário já pode iniciar a análise dos materiais que estão abertos. 
+
 <img width="960" alt="image" src="https://user-images.githubusercontent.com/5096974/230727320-bcb69b70-a05e-4f89-a919-8c68bca54890.png">
 
 
